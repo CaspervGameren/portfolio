@@ -2,7 +2,7 @@
 	import './layout.css';
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
-	import { Navbar, Footer } from '$lib/components';
+	import { Navbar, Footer } from '#lib/components/index.ts';
 
 	let { children }: LayoutProps = $props();
 </script>
