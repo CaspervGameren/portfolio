@@ -8,7 +8,7 @@ This is my personal portfolio site, built to showcase my projects, skills, and b
 
 ## Tech Stack
 
-- [SolidJS](https://www.solidjs.com/) — reactive UI framework
+- [SvelteKit](https://www.solidjs.com/) — Fullstack application framework
 - [Vite](https://vitejs.dev/) — build tool & dev server
 - [Tailwind CSS](https://tailwindcss.com/) — utility-first styling
 - [TypeScript](https://www.typescriptlang.org/)
