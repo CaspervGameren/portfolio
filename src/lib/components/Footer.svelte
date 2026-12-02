@@ -15,6 +15,7 @@
 	<!-- Contact & Socials -->
 	<div>
 		<ul>
+			<li>Instagram: @cuper_dev</li>
 			<li>Contact me: socials@caspervg.com</li>
 		</ul>
 	</div>
