@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f1f1f,100:00db92&amp;height=220&amp;section=header&amp;text=PROJECT%20NAME&amp;fontSize=42&amp;fontColor=f5f5f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Your%20short%20tagline&amp;descAlignY=60&amp;descSize=18" alt="Casper van Gameren — Personal Portfolio" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f1f1f,100:00db92&amp;height=220&amp;section=header&amp;text=Casper%20van%20Gameren&amp;fontSize=42&amp;fontColor=f5f5f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=My%20personal%20advertisement&amp;descAlignY=60&amp;descSize=18" alt="Casper van Gameren — Personal Portfolio" width="100%" />
 
   <p>My peronal advertisement</p>
 
