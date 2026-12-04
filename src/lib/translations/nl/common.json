@@ -1,5 +1,8 @@
 {
-	"greeting": "Hello, {{name}}!",
-	"nav.home": "Home",
-	"nav.about": "About"
+	"nav": {
+		"home": "Home",
+		"projects": "Projecten",
+		"contact": "Contact",
+		"logoAlt": "Persoonlijk logo dat mijn initialen CG combineert, met een mintgroen accent op de G"
+	}
 }
