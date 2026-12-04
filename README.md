@@ -1,4 +1,15 @@
-# Personal Portfolio
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f1f1f,100:00db92&amp;height=220&amp;section=header&amp;text=Casper%20van%20Gameren&amp;fontSize=42&amp;fontColor=f5f5f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=My%20personal%20advertisement&amp;descAlignY=60&amp;descSize=18" alt="Casper van Gameren — Personal Portfolio" width="100%" />
+
+  <p>My peronal advertisement</p>
+
+  <img src="https://img.shields.io/badge/Status-In_progress-1f1f1f?style=for-the-badge&amp;labelColor=00db92" alt="Status: in progress" />
+
+  <br />
+  <sub>Built by Casper van Gameren.</sub>
+</div>
+
+<br />
 
 My personal portfolio can be found at [https://caspervg.com](https://caspervg.com)
 
@@ -8,7 +19,7 @@ This is my personal portfolio site, built to showcase my projects, skills, and b
 
 ## Tech Stack
 
-- [SolidJS](https://www.solidjs.com/) — reactive UI framework
+- [SvelteKit](https://www.solidjs.com/) — Fullstack application framework
 - [Vite](https://vitejs.dev/) — build tool & dev server
 - [Tailwind CSS](https://tailwindcss.com/) — utility-first styling
 - [TypeScript](https://www.typescriptlang.org/)
@@ -34,3 +45,8 @@ bun run build
 ## License
 
 © 2026 Casper van Gameren. All rights reserved.
+
+<div align="center">
+  <sub>Designed with curiosity. Built to keep growing.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00db92,100:1f1f1f&amp;height=100&amp;section=footer" alt="" width="100%" />
+</div>

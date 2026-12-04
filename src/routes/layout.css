@@ -1,2 +1,9 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+@theme {
+	--font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+	--color-brand: hsl(160, 100%, 43%);
+	--color-black: hsl(0, 0%, 12%);
+	--color-white: hsl(0, 0%, 96%);
+}
