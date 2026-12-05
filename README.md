@@ -19,10 +19,12 @@ This is my personal portfolio site, built to showcase my projects, skills, and b
 
 ## Tech Stack
 
-- [SvelteKit](https://www.solidjs.com/) — Fullstack application framework
+- [SvelteKit](https://svelte.dev/docs/) — Fullstack application framework
 - [Vite](https://vitejs.dev/) — build tool & dev server
+- [Vitest](https://vitest.dev/) — Functional unit / component testing
 - [Tailwind CSS](https://tailwindcss.com/) — utility-first styling
 - [TypeScript](https://www.typescriptlang.org/)
+- [Playwright](https://playwright.dev/docs) - e2e testing before pulling
 - [Bun](https://bun.sh/) — package manager & runtime
 
 ## Deployment
