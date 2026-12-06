@@ -16,6 +16,7 @@ My personal portfolio can be found at [https://caspervg.com](https://caspervg.co
 ## About
 
 This is my personal portfolio site, built to showcase my projects, skills, and background. It's a living project — I'll be adding sections and polishing things over time.
+Updates will include mainly styling once this new version has been built and published
 
 ## Tech Stack
 
