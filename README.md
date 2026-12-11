@@ -26,6 +26,7 @@ This is my personal portfolio site, built to showcase my projects, skills, and b
 | Deep green | `#007A52` | `hsl(160.33, 100%, 23.92%)` | Small accent text on light backgrounds |
 | Off-white | `#F5F5F5` | `hsl(0, 0%, 96.08%)` | Light background and text on dark backgrounds |
 | Charcoal | `#1F1F1F` | `hsl(0, 0%, 12.16%)` | Dark background and text on light backgrounds |
+| Dark gray | `#2F2F2F` | `hsl(0, 0%, 18.43%)` | Secondary surfaces on dark backgrounds |
 
 ## Tech Stack
 
