@@ -21,11 +21,11 @@ This is my personal portfolio site, built to showcase my projects, skills, and b
 
 | Color | HEX | HSL | Use |
 | --- | --- | --- | --- |
-| Bright mint | `#00D991` | `hsl(160, 100%, 43%)` | Accents on dark backgrounds |
-| Mint green | `#00BD7E` | `hsl(160, 100%, 37%)` | Light-theme logo and decorative icons |
-| Deep green | `#007A52` | `hsl(160, 100%, 24%)` | Small accent text on light backgrounds |
-| Off-white | `#F5F5F5` | `hsl(0, 0%, 96%)` | Light background and text on dark backgrounds |
-| Charcoal | `#1F1F1F` | `hsl(0, 0%, 12%)` | Dark background and text on light backgrounds |
+| Bright mint | `#00D991` | `hsl(160.09, 100%, 42.55%)` | Accents on dark backgrounds |
+| Mint green | `#00BD7E` | `hsl(160, 100%, 37.06%)` | Light-theme logo and decorative icons |
+| Deep green | `#007A52` | `hsl(160.33, 100%, 23.92%)` | Small accent text on light backgrounds |
+| Off-white | `#F5F5F5` | `hsl(0, 0%, 96.08%)` | Light background and text on dark backgrounds |
+| Charcoal | `#1F1F1F` | `hsl(0, 0%, 12.16%)` | Dark background and text on light backgrounds |
 
 ## Tech Stack
 
